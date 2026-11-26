@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contacto - come y pasa </title>
+</head>
+<link rel="stylesheet" href="estilos.css">
+<body>
+ <h1 > Restaurante Come y Pasa </h1>
+<nav>
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="Informacion.html">Informacion y Carta</a></li>
+        <li><a href="Contacto.html">Contacto</a></li>
+    </ul>
+</nav>
+<main>
+    <h2>Contacto y Reservas</h2>
+    <p> Rellena Este Formulario para Hacer una Reserva o  Consulta :</p>
+    <form>
+        <label for="motivo">motivo:</label><br>
+        <select id="motivo" name="motivo">
+            <option value="Reserva">Hacer una reserva</option>
+            <option value="consulta"> Hacer una Consulta de alergenos</option>
+            <option value="evento">Eventos o Grupos</option> 
+        </select><br><br
+     <p>turno:</p>
+     <input type="radio" id="comida" name="turno"  value="comida" checked>
+     <label for="comida">Comida</label>
+        <input type="radio" id="cena" name="turno" value="cena">
+        <label for="cena">Cena</label><br><br>
+
+        <p>
+            <label>Nombre:</label><br>
+            <input type="text" name="nombre" required>
+        </p>
+        <P>
+            <label>Correo Electronico:</label><br>
+            <input type="email" name= "correo" required>
+        </P>
+        <p>
+            <label> Mensaje o Reserva:</label><br>
+            <textarea name="mensaje" rows="4" cols="30"></textarea>
+        </p>
+        <button type="submit">Enviar</button>
+    </form>
+</main>
+</body>
+</html>
+
+
